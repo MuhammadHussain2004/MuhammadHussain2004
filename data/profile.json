@@ -1,36 +1,36 @@
 {
   "taglines": [
-    "Full-Stack MERN Developer",
-    "Software Engineering Student",
-    "IBM Certified JavaScript Developer",
-    "Building Scalable RESTful APIs",
-    "Passionate about Clean Code & Testing"
+    "Software Engineer & MERN Stack Developer",
+    "Building Scalable RESTful Applications",
+    "IBM-Certified Full-Stack Developer",
+    "BSCS Graduate with 3.7/4.0 CGPA",
+    "Passionate about Data Structures & OOP"
   ],
-  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I build RESTful APIs and database-backed applications using React, Node.js, Express, MongoDB, and MySQL, with a focus on JWT/RBAC, automated testing, and robust system architecture.",
+  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I build RESTful APIs and database-backed applications using React, Node.js, Express, MongoDB, and MySQL, with expertise in JWT/RBAC, automated testing, and deterministic recommendation systems.",
   "aboutBullets": [
     {
       "emoji": "🎓",
-      "text": "Pursuing **BS in Computer Science** at Sindh Madressatul Islam University (CGPA 3.7/4.0)."
+      "text": "BS in Computer Science from **Sindh Madressatul Islam University** (3.7/4.0 CGPA)."
     },
     {
-      "emoji": "💼",
-      "text": "Completed MERN Stack Internship at **10Pearls** (10Shine Program)."
+      "emoji": "💻",
+      "text": "Experienced in **MERN stack** development with 10+ full-stack applications deployed."
     },
     {
       "emoji": "📜",
-      "text": "Certified as an **IBM Full-Stack JavaScript Developer** via Coursera."
+      "text": "IBM Full-Stack JavaScript Developer Professional Certificate holder."
     },
     {
       "emoji": "🚀",
-      "text": "Developed 10+ full-stack applications including marketplaces and management systems."
+      "text": "Completed a professional internship at **10Pearls** (10Shine Program)."
     },
     {
       "emoji": "🛠️",
-      "text": "Proficient in **MERN stack**, TypeScript, SQL, and modern CI/CD workflows."
+      "text": "Proficient in TDD, Git workflows, RESTful API design, and cloud deployment."
     },
     {
       "emoji": "📧",
-      "text": "Open to collaboration: [muhammadhussaintech@gmail.com](mailto:muhammadhussaintech@gmail.com)."
+      "text": "Open to collaborations: [muhammadhussaintech@gmail.com](mailto:muhammadhussaintech@gmail.com)."
     }
   ],
   "projectNameOverrides": {
@@ -55,7 +55,7 @@
       "category": "Experience",
       "title": "Self-Directed Learning & Development",
       "period": "Sep 2022 - Present",
-      "description": "Independent study and development of 10+ full-stack MERN applications using test-driven development.",
+      "description": "Independent study and development of 10+ full-stack MERN applications using iterative, test-driven workflows.",
       "link": ""
     },
     {
@@ -69,7 +69,7 @@
       "category": "Certification",
       "title": "IBM Full-Stack JavaScript Developer",
       "period": "Sep 2026",
-      "description": "Professional Certificate from IBM via Coursera.",
+      "description": "Professional Certificate issued by IBM via Coursera.",
       "link": "https://coursera.org/verify/professional-cert/ACOM3SC87IX4"
     },
     {
