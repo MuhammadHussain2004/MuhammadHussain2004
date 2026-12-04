@@ -2,11 +2,11 @@
   "taglines": [
     "Software Engineer & MERN Stack Developer",
     "Building Scalable RESTful Applications",
+    "IBM Certified Full-Stack Developer",
     "BSCS Graduate with 3.7/4.0 CGPA",
-    "IBM-Certified Full-Stack Developer",
     "Passionate about Clean Code & Testing"
   ],
-  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I specialize in building RESTful APIs and database-backed applications using React, Node.js, Express, MongoDB, and MySQL, with a focus on JWT/RBAC, automated testing, and deterministic recommendation systems.",
+  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I build RESTful APIs and database-backed applications using React, Node.js, Express, MongoDB, and MySQL, with a focus on JWT/RBAC, automated testing, and deterministic recommendation systems.",
   "aboutBullets": [
     {
       "emoji": "🎓",
@@ -14,23 +14,23 @@
     },
     {
       "emoji": "💻",
-      "text": "Experienced in **MERN stack** development with 10+ full-stack projects deployed."
+      "text": "Experienced MERN stack developer with 10+ full-stack applications deployed."
     },
     {
       "emoji": "📜",
-      "text": "IBM Certified Full-Stack JavaScript Developer."
+      "text": "IBM Full-Stack JavaScript Developer Professional Certificate holder."
     },
     {
       "emoji": "🚀",
-      "text": "Completed a professional MERN internship at **10Pearls**."
+      "text": "Former 10Pearls intern focused on REST API design and automated testing."
     },
     {
       "emoji": "🛠️",
-      "text": "Proficient in TDD, Mocha/Chai testing, and SonarQube code quality standards."
+      "text": "Proficient in Git, Docker, SonarQube, and test-driven development workflows."
     },
     {
       "emoji": "📧",
-      "text": "Open to collaborations: [muhammadhussaintech@gmail.com](mailto:muhammadhussaintech@gmail.com)."
+      "text": "Open to professional collaborations via muhammadhussaintech@gmail.com."
     }
   ],
   "projectNameOverrides": {
@@ -48,14 +48,14 @@
       "category": "Experience",
       "title": "10Pearls - 10Shine Program",
       "period": "Apr 2026 - May 2026",
-      "description": "MERN Stack Development Intern focused on REST API design, JWT authentication, and automated testing.",
+      "description": "MERN Stack Development Intern building REST APIs, MySQL data models, and implementing Mocha/Chai tests.",
       "link": "https://github.com/MuhammadHussain2004/resume/blob/master/certificates/10Pearls_10Shine_Internship_Certificate.pdf"
     },
     {
       "category": "Experience",
       "title": "Self-Directed Learning & Development",
       "period": "Sep 2022 - Present",
-      "description": "Independent development of 10+ full-stack MERN applications using Git and TDD workflows.",
+      "description": "Independent development of 10+ full-stack MERN applications using iterative, test-driven development.",
       "link": ""
     },
     {
