@@ -4,13 +4,17 @@
     "BSCS Student with 3.7/4.0 CGPA",
     "IBM Certified Full-Stack Developer",
     "Specialist in RESTful API Design",
-    "Expertise in React, Node.js & MongoDB"
+    "Expertise in React & Node.js"
   ],
-  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL; experienced in JWT/RBAC, automated testing, and deterministic recommendation systems. IBM-certified; CGPA 3.7/4.0.",
+  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL; experienced in JWT/RBAC, automated testing, and deterministic recommendation systems.",
   "aboutBullets": [
     {
       "emoji": "",
-      "text": "🎓 **BSCS student** at Sindh Madressatul Islam University"
+      "text": "🎓 **BSCS student** with a 3.7/4.0 CGPA"
+    },
+    {
+      "emoji": "",
+      "text": "💻 **MERN Stack** specialist (React, Node, Express, MongoDB)"
     },
     {
       "emoji": "",
@@ -18,19 +22,15 @@
     },
     {
       "emoji": "",
-      "text": "💻 **MERN Stack** expert building scalable web apps"
+      "text": "🛠️ Experienced in **RESTful APIs** and database design"
     },
     {
       "emoji": "",
-      "text": "🛠️ Proficient in **RESTful APIs** and database design"
+      "text": "🧪 Skilled in **automated testing** with Mocha/Chai"
     },
     {
       "emoji": "",
-      "text": "🧪 Experienced in **automated testing** with Mocha/Chai"
-    },
-    {
-      "emoji": "",
-      "text": "📧 Contact via **muhammadhussaintech@gmail.com**"
+      "text": "📧 Reach me at **muhammadhussaintech@gmail.com**"
     }
   ],
   "projectNameOverrides": {
@@ -69,7 +69,7 @@
       "category": "Certification",
       "title": "IBM Full-Stack JavaScript Developer",
       "period": "Sep 2026",
-      "description": "Professional Certificate via IBM and Coursera.",
+      "description": "Professional Certificate from IBM via Coursera.",
       "link": "https://coursera.org/verify/professional-cert/ACOM3SC87IX4"
     },
     {
