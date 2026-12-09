@@ -4,17 +4,17 @@
     "BSCS Student with 3.7/4.0 CGPA",
     "IBM Certified Full-Stack Developer",
     "Specialist in RESTful API Design",
-    "Expertise in React & Node.js"
+    "Expertise in React, Node.js & MongoDB"
   ],
   "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL; experienced in JWT/RBAC, automated testing, and deterministic recommendation systems.",
   "aboutBullets": [
     {
       "emoji": "",
-      "text": "🎓 **BSCS student** with a 3.7/4.0 CGPA"
+      "text": "🎓 **BSCS candidate** with a 3.7/4.0 CGPA"
     },
     {
       "emoji": "",
-      "text": "💻 **MERN Stack** specialist (React, Node, Express, MongoDB)"
+      "text": "💻 **MERN stack specialist** building scalable apps"
     },
     {
       "emoji": "",
@@ -22,15 +22,15 @@
     },
     {
       "emoji": "",
-      "text": "🛠️ Experienced in **RESTful APIs** and database design"
+      "text": "🛠️ Experienced in **JWT, RBAC, and automated testing**"
     },
     {
       "emoji": "",
-      "text": "🧪 Skilled in **automated testing** with Mocha/Chai"
+      "text": "🚀 Deployed **10+ full-stack applications**"
     },
     {
       "emoji": "",
-      "text": "📧 Reach me at **muhammadhussaintech@gmail.com**"
+      "text": "📧 Contact via **muhammadhussaintech@gmail.com**"
     }
   ],
   "projectNameOverrides": {
@@ -55,7 +55,7 @@
       "category": "Experience",
       "title": "Self-Directed Learning & Development",
       "period": "Sep 2022 - Present",
-      "description": "Independent Study. Built and deployed 10+ full-stack MERN applications applying OOP and data structures.",
+      "description": "Independent Study. Built and deployed 10+ full-stack MERN applications applying OOP, data structures, and database design.",
       "link": ""
     },
     {
