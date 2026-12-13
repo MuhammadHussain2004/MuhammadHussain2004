@@ -4,17 +4,17 @@
     "Software Engineering Student",
     "IBM Certified JavaScript Developer",
     "RESTful API & Database Specialist",
-    "Building Scalable Web Solutions"
+    "Passionate About Scalable Web Apps"
   ],
   "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL, leveraging JWT/RBAC, automated testing, and deterministic recommendation systems.",
   "aboutBullets": [
     {
       "emoji": "🎓",
-      "text": "BS Computer Science student at **Sindh Madressatul Islam University** (CGPA 3.7/4.0)."
+      "text": "Pursuing **BS in Computer Science** at Sindh Madressatul Islam University (CGPA 3.7/4.0)."
     },
     {
       "emoji": "💻",
-      "text": "Experienced in **MERN stack** development with 10+ deployed full-stack applications."
+      "text": "Experienced in **MERN stack** development with a focus on RESTful API design and database architecture."
     },
     {
       "emoji": "📜",
@@ -22,15 +22,15 @@
     },
     {
       "emoji": "🚀",
-      "text": "Completed professional internship at **10Pearls** (10Shine Program)."
+      "text": "Completed a professional internship at **10Pearls** focusing on scalable web solutions."
     },
     {
       "emoji": "🛠️",
-      "text": "Proficient in **Git, Docker, RESTful API design, and Unit Testing**."
+      "text": "Proficient in **Git, Docker, and CI/CD** workflows for modern web deployment."
     },
     {
       "emoji": "📧",
-      "text": "Open to collaborations: **muhammadhussaintech@gmail.com**."
+      "text": "Open to professional collaborations via **muhammadhussaintech@gmail.com**."
     }
   ],
   "projectNameOverrides": {
@@ -55,7 +55,7 @@
       "category": "Experience",
       "title": "Self-Directed Learning & Development",
       "period": "Sep 2022 - Present",
-      "description": "Independent development of 10+ full-stack MERN applications using test-driven development and Git workflows.",
+      "description": "Independent development of 10+ full-stack MERN applications using TDD and Git workflows.",
       "link": ""
     },
     {
