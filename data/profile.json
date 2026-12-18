@@ -1,36 +1,35 @@
 {
   "taglines": [
-    "Full-Stack MERN Developer",
-    "Software Engineering Student",
-    "IBM Certified JavaScript Developer",
-    "Building Scalable RESTful APIs",
-    "Data Structures & OOP Enthusiast"
+    "Software Engineer & Full-Stack Developer",
+    "MERN Stack Specialist (React, Node.js)",
+    "BSCS Graduate with 3.7 CGPA",
+    "IBM Full-Stack Certified Developer"
   ],
-  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL, leveraging JWT/RBAC, automated testing, and deterministic recommendation systems.",
+  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL; experienced in JWT/RBAC, automated testing, and deterministic recommendation systems. IBM-certified; CGPA 3.7/4.0.",
   "aboutBullets": [
     {
-      "emoji": "🎓",
-      "text": "BSCS student at **Sindh Madressatul Islam University** (3.7/4.0 CGPA)."
+      "emoji": "",
+      "text": "🎓 BS in Computer Science from Sindh Madressatul Islam University (CGPA: 3.7/4.0)"
     },
     {
-      "emoji": "💻",
-      "text": "Experienced in **MERN stack** development with 10+ deployed applications."
+      "emoji": "",
+      "text": "💼 MERN Stack Development Intern experience at 10Pearls"
     },
     {
-      "emoji": "📜",
-      "text": "IBM Certified **Full-Stack JavaScript Developer**."
+      "emoji": "",
+      "text": "📜 IBM Full-Stack JavaScript Developer Professional Certificate holder"
     },
     {
-      "emoji": "🚀",
-      "text": "Interned at **10Pearls** (10Shine Program) building RESTful APIs."
+      "emoji": "",
+      "text": "🛠️ Built full-stack applications like NodeMart Marketplace and Smart Complaint System"
     },
     {
-      "emoji": "🛠️",
-      "text": "Proficient in **Git, Docker, and Test-Driven Development**."
+      "emoji": "",
+      "text": "💻 Proficient in JavaScript, TypeScript, React, Node.js, MongoDB, and MySQL"
     },
     {
-      "emoji": "📧",
-      "text": "Open to collaborations at **muhammadhussaintech@gmail.com**."
+      "emoji": "",
+      "text": "📬 Contact via email at muhammadhussaintech@gmail.com or LinkedIn"
     }
   ],
   "projectNameOverrides": {
@@ -46,44 +45,44 @@
   "resumeHighlights": [
     {
       "category": "Experience",
-      "title": "10Pearls - 10Shine Program",
+      "title": "10Pearls - 10Shine Program - MERN Stack Development Intern",
       "period": "Apr 2026 - May 2026",
-      "description": "MERN Stack Development Intern building REST APIs and implementing Mocha/Chai testing.",
+      "description": "Built data model and REST API for a Notes app using React, Node.js, Express, MySQL, and JWT; added Mocha/Chai tests and handled SonarQube findings.",
       "link": "https://github.com/MuhammadHussain2004/resume/blob/master/certificates/10Pearls_10Shine_Internship_Certificate.pdf"
     },
     {
       "category": "Experience",
-      "title": "Self-Directed Learning & Development",
+      "title": "Self-Directed Learning & Development - Independent Study",
       "period": "Sep 2022 - Present",
-      "description": "Independent development of 10+ full-stack MERN applications using iterative TDD workflows.",
+      "description": "Built and deployed 10+ full-stack MERN applications using React, Node.js, MongoDB/MySQL, OOP, and TDD workflows.",
       "link": ""
     },
     {
       "category": "Education",
-      "title": "Sindh Madressatul Islam University",
+      "title": "Sindh Madressatul Islam University - Bachelor of Science in Computer Science",
       "period": "Sep 2022 - Jun 2026",
-      "description": "Bachelor of Science in Computer Science; CGPA: 3.7/4.0.",
+      "description": "Relevant Coursework: Data Structures, OOP, Database Systems, Software Engineering, Networks, Operating Systems. CGPA: 3.7/4.0.",
       "link": ""
     },
     {
       "category": "Certification",
-      "title": "IBM Full-Stack JavaScript Developer",
+      "title": "IBM Full-Stack JavaScript Developer (Professional Certificate)",
       "period": "Sep 2026",
-      "description": "Professional Certificate via IBM and Coursera.",
+      "description": "Certified by IBM through Coursera.",
       "link": "https://coursera.org/verify/professional-cert/ACOM3SC87IX4"
     },
     {
       "category": "Training",
-      "title": "NextSkill Institute",
+      "title": "NextSkill Institute - Full Stack Development Training (NAVTTC/IBM-aligned)",
       "period": "Jun 2026 - Sep 2026",
-      "description": "Full Stack Development Training (NAVTTC/IBM-aligned) covering HTML5, CSS3, JS, and React.",
+      "description": "Completed HTML5, CSS3, JavaScript, and React training; built portfolio, expense tracker, and multi-page e-commerce app.",
       "link": ""
     },
     {
       "category": "Training",
-      "title": "Saylani Mass IT Training (SMIT)",
+      "title": "Saylani Mass IT Training (SMIT) - Modern Web & App Development Training",
       "period": "Mar 2026 - Present",
-      "description": "Modern Web & App Development Training.",
+      "description": "Participating in modern web and app development training.",
       "link": ""
     }
   ]
