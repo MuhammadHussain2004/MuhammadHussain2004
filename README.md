@@ -5,7 +5,7 @@
 <!-- AUTO-HEADER:END -->
 
 <!-- AUTO-TAGLINE:START -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full-Stack+MERN+Software+Engineer;IBM-Certified+JavaScript+Developer;BSCS+Graduate+with+3.7%2F4.0+CGPA;Specializing+in+RESTful+API+Design;Building+Scalable+Web+Applications)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Engineer+%26+Full-Stack+Developer;MERN+Stack+Developer+%7C+React+%26+Node.js;BS+Computer+Science+%7C+CGPA+3.7%2F4.0;IBM+Certified+Full-Stack+JS+Developer;RESTful+APIs%2C+MongoDB+%26+MySQL+Engineering)](https://git.io/typing-svg)
 <!-- AUTO-TAGLINE:END -->
 
 <img src="https://komarev.com/ghpvc/?username=MuhammadHussain2004&style=for-the-badge&color=00d9ff" alt="Profile Views"/>
@@ -110,14 +110,14 @@
 ## About Me
 
 <!-- AUTO-ABOUT:START -->
-Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I build RESTful APIs and database-backed applications using React, Node.js, Express, MongoDB, and MySQL, with expertise in JWT/RBAC, automated testing, and deterministic recommendation systems.
+Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Builds RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL, with hands-on experience in JWT/RBAC, automated testing, and deterministic recommendation systems.
 
-- 🎓 BS in Computer Science from **Sindh Madressatul Islam University** (3.7/4.0 CGPA).
-- 💻 Experienced MERN stack developer with a focus on **RESTful API** and database architecture.
-- 📜 Certified **IBM Full-Stack JavaScript Developer** via Coursera.
-- 🚀 Professional experience as a **10Pearls** MERN Stack Intern.
-- 🛠️ Proficient in **Git/GitHub**, TDD, and modern deployment platforms like Vercel.
-- 📧 Open to collaboration: [muhammadhussaintech@gmail.com](mailto:muhammadhussaintech@gmail.com).
+- 🎓 Pursuing **BS in Computer Science** at Sindh Madressatul Islam University (CGPA 3.7/4.0, 2022–2026).
+- 📜 **IBM Full-Stack JavaScript Developer** Professional Certificate holder via Coursera.
+- 💼 Completed **MERN Stack Development Internship** at 10Pearls (10Shine Program), building secure REST APIs and automated Mocha/Chai tests.
+- 🛠️ Engineered full-stack applications including **NodeMart** (marketplace), **Smart Complaint Management System** (RBAC state machine), and **BuildBot AI** (PC recommendation SaaS).
+- 💻 Deep focus on **React, Node.js, Express, MongoDB, MySQL**, automated testing, and clean architecture.
+- 📍 Based in **Karachi, Pakistan**; open to software engineering and full-stack development opportunities.
 <!-- AUTO-ABOUT:END -->
 
 ---
@@ -125,12 +125,12 @@ Software Engineer and full-stack MERN developer with a BSCS foundation in data s
 ## Experience & Credentials
 
 <!-- AUTO-RESUME-HIGHLIGHTS:START -->
-- **Experience: [10Pearls - 10Shine Program](https://github.com/MuhammadHussain2004/resume/blob/master/certificates/10Pearls_10Shine_Internship_Certificate.pdf)** · Apr 2026 - May 2026 — MERN Stack Development Intern building REST APIs, implementing JWT authentication, and performing unit testing.
-- **Experience: Self-Directed Learning & Development** · Sep 2022 - Present — Independent development of 10+ full-stack MERN applications applying OOP and test-driven development.
-- **Education: Sindh Madressatul Islam University** · Sep 2022 - Jun 2026 — Bachelor of Science in Computer Science; CGPA: 3.7/4.0.
-- **Certification: [IBM Full-Stack JavaScript Developer](https://coursera.org/verify/professional-cert/ACOM3SC87IX4)** · Sep 2026 — Professional Certificate from IBM via Coursera.
-- **Training: NextSkill Institute** · Jun 2026 - Sep 2026 — Full Stack Development Training (NAVTTC/IBM-aligned) covering HTML5, CSS3, JS, and React.
-- **Training: Saylani Mass IT Training (SMIT)** · Mar 2026 - Present — Modern Web & App Development Training.
+- **Experience: [10Pearls - 10Shine Program — MERN Stack Development Intern](https://github.com/MuhammadHussain2004/resume/blob/master/certificates/10Pearls_10Shine_Internship_Certificate.pdf)** · Apr 2026 - May 2026 — Built data model and REST API for a Notes app using React, Node.js, Express, MySQL, JWT authentication, email verification, CRUD, and search. Added Mocha/Chai tests, addressed SonarQube findings, and collaborated via GitHub PRs and code review.
+- **Experience: Self-Directed Learning & Development — Independent Study** · Sep 2022 - Present — Built and deployed 10+ full-stack MERN applications with React, Node.js, MongoDB/MySQL, applying OOP, data structures, and database design with Git/GitHub and test-driven workflows.
+- **Education: Sindh Madressatul Islam University — Bachelor of Science in Computer Science** · Sep 2022 - Jun 2026 — CGPA: 3.7/4.0. Relevant Coursework: Data Structures, OOP, Database Systems, Software Engineering, Networks, Operating Systems.
+- **Certification: [IBM Full-Stack JavaScript Developer (Professional Certificate)](https://coursera.org/verify/professional-cert/ACOM3SC87IX4)** · Sep 2026 — Professional certification awarded by IBM and Coursera covering modern full-stack JavaScript development.
+- **Training: NextSkill Institute — Full Stack Development Training (NAVTTC/IBM-aligned)** · Jun 2026 - Sep 2026 — Completed HTML5, CSS3, JavaScript, and React training; built portfolio, expense tracker, and multi-page e-commerce app using Git/GitHub.
+- **Training: Saylani Mass IT Training (SMIT) — Modern Web & App Development Training** · Mar 2026 - Present — Modern Web & App Development Training program at SMIT in Karachi, Pakistan.
 <!-- AUTO-RESUME-HIGHLIGHTS:END -->
 
 ---
