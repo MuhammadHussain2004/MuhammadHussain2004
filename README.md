@@ -112,12 +112,12 @@
 <!-- AUTO-ABOUT:START -->
 Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL, leveraging JWT/RBAC, automated testing, and deterministic recommendation systems.
 
-- 🎓 BS Computer Science student at **Sindh Madressatul Islam University** (CGPA 3.7/4.0).
-- 💻 Experienced in **MERN stack** development with 10+ full-stack applications deployed.
+- 🎓 BSCS student at **Sindh Madressatul Islam University** (3.7/4.0 CGPA).
+- 💻 Experienced in **MERN stack** development with 10+ deployed applications.
 - 📜 IBM Full-Stack JavaScript Developer Professional Certificate holder.
 - 🚀 Completed a professional MERN internship at **10Pearls**.
-- 🛠️ Proficient in Git, Docker, RESTful API design, and test-driven development.
-- 📧 Open to collaboration: [muhammadhussaintech@gmail.com](mailto:muhammadhussaintech@gmail.com).
+- 🛠️ Focus on TDD, RESTful API design, and automated testing workflows.
+- 📧 Open to collaborations at **muhammadhussaintech@gmail.com**.
 <!-- AUTO-ABOUT:END -->
 
 ---
@@ -125,8 +125,8 @@ Software Engineer and full-stack MERN developer with a BSCS foundation in data s
 ## Experience & Credentials
 
 <!-- AUTO-RESUME-HIGHLIGHTS:START -->
-- **Experience: [10Pearls - 10Shine Program](https://github.com/MuhammadHussain2004/resume/blob/master/certificates/10Pearls_10Shine_Internship_Certificate.pdf)** · Apr 2026 - May 2026 — MERN Stack Development Intern building REST APIs and implementing automated testing.
-- **Experience: Self-Directed Learning & Development** · Sep 2022 - Present — Independent development of 10+ full-stack MERN applications using TDD workflows.
+- **Experience: [10Pearls - 10Shine Program](https://github.com/MuhammadHussain2004/resume/blob/master/certificates/10Pearls_10Shine_Internship_Certificate.pdf)** · Apr 2026 - May 2026 — MERN Stack Development Intern building REST APIs and implementing Mocha/Chai testing.
+- **Experience: Self-Directed Learning & Development** · Sep 2022 - Present — Independent development of 10+ full-stack MERN applications using TDD and Git workflows.
 - **Education: Sindh Madressatul Islam University** · Sep 2022 - Jun 2026 — Bachelor of Science in Computer Science; CGPA: 3.7/4.0.
 - **Certification: [IBM Full-Stack JavaScript Developer](https://coursera.org/verify/professional-cert/ACOM3SC87IX4)** · Sep 2026 — Professional Certificate from IBM via Coursera.
 - **Training: NextSkill Institute** · Jun 2026 - Sep 2026 — Full Stack Development Training (NAVTTC/IBM-aligned).
