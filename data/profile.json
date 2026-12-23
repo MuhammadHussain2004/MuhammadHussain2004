@@ -3,34 +3,34 @@
     "Full-Stack MERN Developer",
     "Software Engineering Student",
     "IBM Certified JavaScript Developer",
-    "RESTful API & Database Specialist",
-    "Building Scalable Web Applications"
+    "Building Scalable RESTful APIs",
+    "Passionate About Clean Code & Testing"
   ],
   "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL, leveraging JWT/RBAC, automated testing, and deterministic recommendation systems.",
   "aboutBullets": [
     {
       "emoji": "🎓",
-      "text": "BS Computer Science student at **Sindh Madressatul Islam University** (CGPA 3.7/4.0)."
+      "text": "Pursuing **BS in Computer Science** at Sindh Madressatul Islam University (3.7/4.0 CGPA)."
     },
     {
       "emoji": "💻",
-      "text": "Experienced in **MERN stack** development with 10+ deployed full-stack applications."
+      "text": "Experienced **MERN Stack Developer** with a focus on RESTful API design and database architecture."
     },
     {
       "emoji": "📜",
-      "text": "IBM Certified Full-Stack JavaScript Developer."
+      "text": "Certified **IBM Full-Stack JavaScript Developer** via Coursera."
     },
     {
       "emoji": "🚀",
-      "text": "Completed a professional internship at **10Pearls** (10Shine Program)."
+      "text": "Completed a professional internship at **10Pearls** focusing on CRUD and automated testing."
     },
     {
       "emoji": "🛠️",
-      "text": "Proficient in Git, Docker, CI/CD, and test-driven development workflows."
+      "text": "Proficient in **Git, Docker, and CI/CD** workflows for modern web deployment."
     },
     {
       "emoji": "📧",
-      "text": "Open to collaborations: muhammadhussaintech@gmail.com"
+      "text": "Open to collaborations: [muhammadhussaintech@gmail.com](mailto:muhammadhussaintech@gmail.com)."
     }
   ],
   "projectNameOverrides": {
@@ -55,7 +55,7 @@
       "category": "Experience",
       "title": "Self-Directed Learning & Development",
       "period": "Sep 2022 - Present",
-      "description": "Independent development of 10+ full-stack MERN applications using iterative, test-driven development.",
+      "description": "Independent development of 10+ full-stack MERN applications using TDD and Git workflows.",
       "link": ""
     },
     {
@@ -69,7 +69,7 @@
       "category": "Certification",
       "title": "IBM Full-Stack JavaScript Developer",
       "period": "Sep 2026",
-      "description": "Professional Certificate from IBM via Coursera.",
+      "description": "Professional Certificate issued by IBM via Coursera.",
       "link": "https://coursera.org/verify/professional-cert/ACOM3SC87IX4"
     },
     {
