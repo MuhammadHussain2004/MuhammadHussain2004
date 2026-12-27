@@ -1,36 +1,36 @@
 {
   "taglines": [
-    "Software Engineer & Full-Stack Developer",
-    "MERN Stack Developer (Node, Express,",
-    "BS Computer Science (CGPA 3.7/4.0)",
-    "IBM Certified Full-Stack JS Developer",
-    "RESTful API & Database-Backed App Builder"
+    "Full-Stack MERN Developer",
+    "Software Engineering Student",
+    "IBM Certified JavaScript Developer",
+    "RESTful API & Database Specialist",
+    "Building Scalable Web Applications"
   ],
-  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Builds RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL, with hands-on experience in JWT/RBAC, automated testing, and deterministic recommendation systems. IBM-certified with a 3.7/4.0 CGPA.",
+  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. I build RESTful APIs and database-backed applications using React, Node.js, Express, MongoDB, and MySQL, with expertise in JWT/RBAC, automated testing, and deterministic recommendation systems.",
   "aboutBullets": [
     {
       "emoji": "🎓",
-      "text": "Pursuing **BS in Computer Science** at Sindh Madressatul Islam University (CGPA: 3.7/4.0, Sep 2022 – Jun 2026)."
+      "text": "Pursuing **BS in Computer Science** at Sindh Madressatul Islam University (CGPA 3.7/4.0)."
+    },
+    {
+      "emoji": "💻",
+      "text": "Experienced **MERN Stack Developer** with a focus on RESTful API design and database architecture."
     },
     {
       "emoji": "📜",
-      "text": "Certified **IBM Full-Stack JavaScript Developer** via Coursera (Sep 2026)."
-    },
-    {
-      "emoji": "💼",
-      "text": "Completed **MERN Stack Development Internship** at 10Pearls (10Shine Program, Apr 2026 – May 2026)."
-    },
-    {
-      "emoji": "⚙️",
-      "text": "Core stack: **React, Node.js, Express, MongoDB, MySQL**, building secure RESTful APIs with JWT and RBAC."
+      "text": "Certified **IBM Full-Stack JavaScript Developer** via Coursera."
     },
     {
       "emoji": "🚀",
-      "text": "Engineered full-stack platforms including NodeMart Marketplace, Smart Complaint Management System, and BuildBot AI SaaS."
+      "text": "Completed a professional **MERN Stack Internship** at 10Pearls."
     },
     {
-      "emoji": "📍",
-      "text": "Based in **Karachi, Pakistan** • Reachable at [muhammadhussaintech@gmail.com](mailto:muhammadhussaintech@gmail.com)."
+      "emoji": "🛠️",
+      "text": "Proficient in **Git, Docker, and CI/CD** workflows for modern web deployment."
+    },
+    {
+      "emoji": "📧",
+      "text": "Open to collaborations: [muhammadhussaintech@gmail.com](mailto:muhammadhussaintech@gmail.com)."
     }
   ],
   "projectNameOverrides": {
@@ -46,44 +46,44 @@
   "resumeHighlights": [
     {
       "category": "Experience",
-      "title": "MERN Stack Development Intern — 10Pearls (10Shine Program)",
+      "title": "10Pearls - 10Shine Program",
       "period": "Apr 2026 - May 2026",
-      "description": "Built data model and REST API for a Notes app using React, Node.js, Express, MySQL, JWT, email verification, and search; added Mocha/Chai tests and addressed SonarQube findings.",
+      "description": "MERN Stack Development Intern focusing on REST API development, JWT authentication, and automated testing.",
       "link": "https://github.com/MuhammadHussain2004/resume/blob/master/certificates/10Pearls_10Shine_Internship_Certificate.pdf"
     },
     {
       "category": "Experience",
-      "title": "Independent Study — Self-Directed Learning & Development",
+      "title": "Self-Directed Learning & Development",
       "period": "Sep 2022 - Present",
-      "description": "Built and deployed 10+ full-stack MERN applications using React, Node.js, and MongoDB/MySQL applying OOP, data structures, and database design with Git/GitHub workflows.",
+      "description": "Independent development of 10+ full-stack MERN applications using test-driven development and Git workflows.",
       "link": ""
     },
     {
       "category": "Education",
-      "title": "BS in Computer Science — Sindh Madressatul Islam University",
+      "title": "Sindh Madressatul Islam University",
       "period": "Sep 2022 - Jun 2026",
-      "description": "CGPA: 3.7/4.0. Coursework includes Data Structures, OOP, Database Systems, Software Engineering, Networks, and Operating Systems.",
+      "description": "Bachelor of Science in Computer Science; CGPA: 3.7/4.0.",
       "link": ""
     },
     {
       "category": "Certification",
-      "title": "IBM Full-Stack JavaScript Developer (Professional Certificate) — IBM, Coursera",
+      "title": "IBM Full-Stack JavaScript Developer",
       "period": "Sep 2026",
-      "description": "Professional certificate in full-stack JavaScript development covering modern web frameworks and backend architectures.",
+      "description": "Professional Certificate issued by IBM via Coursera.",
       "link": "https://coursera.org/verify/professional-cert/ACOM3SC87IX4"
     },
     {
       "category": "Training",
-      "title": "Full Stack Development Training (NAVTTC/IBM-aligned) — NextSkill Institute",
+      "title": "NextSkill Institute (NAVTTC/IBM-aligned)",
       "period": "Jun 2026 - Sep 2026",
-      "description": "Completed training in HTML5, CSS3, JavaScript, and React; developed a portfolio, expense tracker, and multi-page e-commerce app.",
+      "description": "Full Stack Development Training covering HTML5, CSS3, JavaScript, and React.",
       "link": ""
     },
     {
       "category": "Training",
-      "title": "Modern Web & App Development Training — Saylani Mass IT Training (SMIT)",
+      "title": "Saylani Mass IT Training (SMIT)",
       "period": "Mar 2026 - Present",
-      "description": "Comprehensive practical training covering modern web and application development stacks.",
+      "description": "Modern Web & App Development Training.",
       "link": ""
     }
   ]
