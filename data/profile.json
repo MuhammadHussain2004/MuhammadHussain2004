@@ -1,36 +1,35 @@
 {
   "taglines": [
-    "Software Engineer & MERN Developer",
-    "BSCS Student with a 3.7 CGPA",
-    "IBM Certified JavaScript Developer",
-    "RESTful API & Database Specialist",
-    "Full-Stack Web App Builder"
+    "Software Engineer & MERN Stack Developer",
+    "BSCS Student with a 3.7/4.0 CGPA",
+    "IBM Certified Full-Stack Developer",
+    "RESTful APIs & Database Specialist"
   ],
   "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL; experienced in JWT/RBAC, automated testing, and deterministic recommendation systems. IBM-certified; CGPA 3.7/4.0.",
   "aboutBullets": [
     {
       "emoji": "",
-      "text": "🎓 **Education**: BS in Computer Science at Sindh Madressatul Islam University (Sep 2022 - Jun 2026, CGPA: 3.7/4.0)."
+      "text": "🎓 Studying BS Computer Science at Sindh Madressatul Islam University (CGPA: 3.7/4.0)"
     },
     {
       "emoji": "",
-      "text": "💼 **Experience**: MERN Stack Development Intern at 10Pearls (Apr 2026 - May 2026)."
+      "text": "💼 Completed MERN Stack Development Internship at 10Pearls"
     },
     {
       "emoji": "",
-      "text": "📜 **Certification**: IBM Full-Stack JavaScript Developer Professional Certificate (Sep 2026)."
+      "text": "📜 Certified as an IBM Full-Stack JavaScript Developer"
     },
     {
       "emoji": "",
-      "text": "🛠️ **Training**: Completed NextSkill NAVTTC-aligned and SMIT Full Stack Development programs."
+      "text": "🚀 Developed production-grade projects like NodeMart, Smart Complaint System, and BuildBot AI"
     },
     {
       "emoji": "",
-      "text": "🚀 **Projects**: Built NodeMart, Smart Complaint Management System, and BuildBot AI PC Recommendation SaaS."
+      "text": "🛠️ Skilled in JavaScript, React, Node.js, Express, MongoDB, MySQL, and RESTful APIs"
     },
     {
       "emoji": "",
-      "text": "📬 **Contact**: Reachable at muhammadhussaintech@gmail.com or via GitHub at MuhammadHussain2004."
+      "text": "📫 Contact via email at muhammadhussaintech@gmail.com or via GitHub at MuhammadHussain2004"
     }
   ],
   "projectNameOverrides": {
@@ -48,42 +47,42 @@
       "category": "Experience",
       "title": "10Pearls - 10Shine Program - MERN Stack Development Intern",
       "period": "Apr 2026 - May 2026",
-      "description": "Built data models, REST APIs for Notes app, and added Mocha/Chai tests while addressing SonarQube findings.",
+      "description": "Built the data model and REST API for a Notes application using React, Node.js, Express, MySQL, JWT authentication, email verification, CRUD, and search.",
       "link": "https://github.com/MuhammadHussain2004/resume/blob/master/certificates/10Pearls_10Shine_Internship_Certificate.pdf"
     },
     {
       "category": "Experience",
       "title": "Self-Directed Learning & Development - Independent Study",
       "period": "Sep 2022 - Present",
-      "description": "Built and deployed 10+ full-stack MERN applications applying OOP, data structures, and database design.",
+      "description": "Built and deployed 10+ full-stack MERN applications with React, Node.js, MongoDB/MySQL, applying OOP, data structures, and database design.",
       "link": ""
     },
     {
       "category": "Education",
       "title": "Sindh Madressatul Islam University - Bachelor of Science in Computer Science",
       "period": "Sep 2022 - Jun 2026",
-      "description": "Relevant Coursework: Data Structures, OOP, Database Systems, Software Engineering, Networks, Operating Systems. CGPA: 3.7/4.0.",
+      "description": "CGPA: 3.7/4.0. Relevant Coursework: Data Structures, OOP, Database Systems, Software Engineering, Networks, Operating Systems.",
       "link": ""
     },
     {
       "category": "Certification",
       "title": "IBM Full-Stack JavaScript Developer (Professional Certificate)",
       "period": "Sep 2026",
-      "description": "Professional certification earned through IBM on Coursera.",
+      "description": "Completed IBM Professional Certificate via Coursera.",
       "link": "https://coursera.org/verify/professional-cert/ACOM3SC87IX4"
     },
     {
       "category": "Training",
-      "title": "NextSkill Institute - Full Stack Development Training (NAVTTC/IBM-aligned)",
+      "title": "Full Stack Development Training (NAVTTC/IBM-aligned) - NextSkill Institute",
       "period": "Jun 2026 - Sep 2026",
-      "description": "Completed HTML5, CSS3, JavaScript, and React training; built portfolio, expense tracker, and e-commerce app.",
+      "description": "Completed HTML5, CSS3, JavaScript, and React training; built a portfolio, expense tracker, and multi-page e-commerce app using Git/GitHub.",
       "link": ""
     },
     {
       "category": "Training",
-      "title": "Saylani Mass IT Training (SMIT) - Modern Web & App Development Training",
+      "title": "Modern Web & App Development Training - Saylani Mass IT Training (SMIT)",
       "period": "Mar 2026 - Present",
-      "description": "Modern web and app development training program.",
+      "description": "Participating in modern web and app development training program.",
       "link": ""
     }
   ]
