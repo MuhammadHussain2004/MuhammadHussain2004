@@ -1,36 +1,36 @@
 {
   "taglines": [
-    "Software Engineer & Full-Stack Developer",
-    "MERN Stack Developer (Node, Express,",
-    "BS Computer Science | CGPA 3.7/4.0",
-    "IBM Certified Full-Stack JS Developer",
-    "RESTful API & Database-Backed App Engineer"
+    "Software Engineer & MERN Developer",
+    "BSCS Student with a 3.7 CGPA",
+    "IBM Certified JavaScript Developer",
+    "RESTful API & Database Specialist",
+    "Full-Stack Web App Builder"
   ],
-  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Builds RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL, with hands-on experience in JWT/RBAC, automated testing, and deterministic recommendation systems.",
+  "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL; experienced in JWT/RBAC, automated testing, and deterministic recommendation systems. IBM-certified; CGPA 3.7/4.0.",
   "aboutBullets": [
     {
-      "emoji": "🎓",
-      "text": "Pursuing **BS in Computer Science** at Sindh Madressatul Islam University (CGPA 3.7/4.0, 2022–2026)."
+      "emoji": "",
+      "text": "🎓 **Education**: BS in Computer Science at Sindh Madressatul Islam University (Sep 2022 - Jun 2026, CGPA: 3.7/4.0)."
     },
     {
-      "emoji": "📜",
-      "text": "Certified **IBM Full-Stack JavaScript Developer** via Coursera."
+      "emoji": "",
+      "text": "💼 **Experience**: MERN Stack Development Intern at 10Pearls (Apr 2026 - May 2026)."
     },
     {
-      "emoji": "💼",
-      "text": "Former **MERN Stack Development Intern** at 10Pearls (10Shine Program)."
+      "emoji": "",
+      "text": "📜 **Certification**: IBM Full-Stack JavaScript Developer Professional Certificate (Sep 2026)."
     },
     {
-      "emoji": "💻",
-      "text": "Engineered full-stack applications including **NodeMart**, **Smart Complaint Management System**, and **BuildBot AI SaaS**."
+      "emoji": "",
+      "text": "🛠️ **Training**: Completed NextSkill NAVTTC-aligned and SMIT Full Stack Development programs."
     },
     {
-      "emoji": "🛠️",
-      "text": "Core stack: **React, Node.js, Express, MongoDB, MySQL, TypeScript, and REST APIs**."
+      "emoji": "",
+      "text": "🚀 **Projects**: Built NodeMart, Smart Complaint Management System, and BuildBot AI PC Recommendation SaaS."
     },
     {
-      "emoji": "📍",
-      "text": "Based in **Karachi, Pakistan**; reachable at **muhammadhussaintech@gmail.com**."
+      "emoji": "",
+      "text": "📬 **Contact**: Reachable at muhammadhussaintech@gmail.com or via GitHub at MuhammadHussain2004."
     }
   ],
   "projectNameOverrides": {
@@ -46,44 +46,44 @@
   "resumeHighlights": [
     {
       "category": "Experience",
-      "title": "MERN Stack Development Intern — 10Pearls (10Shine Program)",
+      "title": "10Pearls - 10Shine Program - MERN Stack Development Intern",
       "period": "Apr 2026 - May 2026",
-      "description": "Built data model and REST API for a Notes app using React, Node.js, Express, MySQL, JWT authentication, email verification, Mocha/Chai tests, and SonarQube quality fixes.",
+      "description": "Built data models, REST APIs for Notes app, and added Mocha/Chai tests while addressing SonarQube findings.",
       "link": "https://github.com/MuhammadHussain2004/resume/blob/master/certificates/10Pearls_10Shine_Internship_Certificate.pdf"
     },
     {
       "category": "Experience",
-      "title": "Independent Study — Self-Directed Learning & Development",
+      "title": "Self-Directed Learning & Development - Independent Study",
       "period": "Sep 2022 - Present",
-      "description": "Built and deployed 10+ full-stack MERN applications using React, Node.js, and MongoDB/MySQL applying OOP, data structures, and database design with Git-driven workflows.",
+      "description": "Built and deployed 10+ full-stack MERN applications applying OOP, data structures, and database design.",
       "link": ""
     },
     {
       "category": "Education",
-      "title": "Bachelor of Science in Computer Science — Sindh Madressatul Islam University",
+      "title": "Sindh Madressatul Islam University - Bachelor of Science in Computer Science",
       "period": "Sep 2022 - Jun 2026",
-      "description": "CGPA 3.7/4.0. Coursework includes Data Structures, OOP, Database Systems, Software Engineering, Networks, and Operating Systems.",
+      "description": "Relevant Coursework: Data Structures, OOP, Database Systems, Software Engineering, Networks, Operating Systems. CGPA: 3.7/4.0.",
       "link": ""
     },
     {
       "category": "Certification",
-      "title": "IBM Full-Stack JavaScript Developer (Professional Certificate) — IBM, Coursera",
+      "title": "IBM Full-Stack JavaScript Developer (Professional Certificate)",
       "period": "Sep 2026",
-      "description": "Professional certification validating full-stack JavaScript development competencies.",
+      "description": "Professional certification earned through IBM on Coursera.",
       "link": "https://coursera.org/verify/professional-cert/ACOM3SC87IX4"
     },
     {
       "category": "Training",
-      "title": "Full Stack Development Training (NAVTTC/IBM-aligned) — NextSkill Institute",
+      "title": "NextSkill Institute - Full Stack Development Training (NAVTTC/IBM-aligned)",
       "period": "Jun 2026 - Sep 2026",
-      "description": "Completed HTML5, CSS3, JavaScript, and React training; built portfolio, expense tracker, and multi-page e-commerce app.",
+      "description": "Completed HTML5, CSS3, JavaScript, and React training; built portfolio, expense tracker, and e-commerce app.",
       "link": ""
     },
     {
       "category": "Training",
-      "title": "Modern Web & App Development Training — Saylani Mass IT Training (SMIT)",
+      "title": "Saylani Mass IT Training (SMIT) - Modern Web & App Development Training",
       "period": "Mar 2026 - Present",
-      "description": "Modern web and application development training program.",
+      "description": "Modern web and app development training program.",
       "link": ""
     }
   ]
