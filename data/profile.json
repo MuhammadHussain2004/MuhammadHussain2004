@@ -1,39 +1,36 @@
 {
   "taglines": [
-    "Software Engineer & MERN Developer",
-    "BSCS Student with a 3.7/4.0 CGPA",
+    "Software Engineer & Full-Stack MERN Dev",
+    "BSCS Graduate with 3.7/4.0 CGPA",
     "IBM Certified JavaScript Developer",
-    "Full-Stack API & Database Engineer"
+    "RESTful APIs & Database-Backed Apps",
+    "Building Scalable Web Solutions"
   ],
   "aboutIntro": "Software Engineer and full-stack MERN developer with a BSCS foundation in data structures, object-oriented design, databases, and software engineering. Build RESTful APIs and database-backed applications with React, Node.js, Express, MongoDB, and MySQL; experienced in JWT/RBAC, automated testing, and deterministic recommendation systems. IBM-certified; CGPA 3.7/4.0.",
   "aboutBullets": [
     {
       "emoji": "",
-      "text": "🎓 BS in Computer Science at Sindh Madressatul Islam University (Sep 2022 - Jun 2026, CGPA: 3.7/4.0)"
+      "text": "🎓 **Education**: BS in Computer Science from Sindh Madressatul Islam University (CGPA: 3.7/4.0)."
     },
     {
       "emoji": "",
-      "text": "💻 MERN Stack Development Intern at 10Pearls - 10Shine Program (Apr 2026 - May 2026)"
+      "text": "💻 **Engineering Focus**: Building full-stack MERN applications, RESTful APIs, and recommendation SaaS."
     },
     {
       "emoji": "",
-      "text": "📜 IBM Full-Stack JavaScript Developer Professional Certificate (Sep 2026)"
+      "text": "💼 **Experience**: MERN Stack Development Intern at 10Pearls and independent developer."
     },
     {
       "emoji": "",
-      "text": "🚀 Developed production-grade projects including NodeMart, Smart Complaint System, and BuildBot AI"
+      "text": "📜 **Certifications**: IBM Full-Stack JavaScript Developer Professional Certificate."
     },
     {
       "emoji": "",
-      "text": "🛠️ Proficient in JavaScript, React, Node.js, Express, MongoDB, MySQL, and modern DevOps tools"
+      "text": "🏫 **Training**: Completed programs at NextSkill Institute (NAVTTC) and Saylani Mass IT Training (SMIT)."
     },
     {
       "emoji": "",
-      "text": "📍 Based in Karachi, Pakistan"
-    },
-    {
-      "emoji": "",
-      "text": "✉️ Contact: muhammadhussaintech@gmail.com"
+      "text": "📫 **Contact**: Reachable at muhammadhussaintech@gmail.com and GitHub @MuhammadHussain2004."
     }
   ],
   "projectNameOverrides": {
@@ -65,14 +62,14 @@
       "category": "Education",
       "title": "Sindh Madressatul Islam University - Bachelor of Science in Computer Science",
       "period": "Sep 2022 - Jun 2026",
-      "description": "CGPA: 3.7/4.0. Relevant Coursework: Data Structures, OOP, Database Systems, Software Engineering, Networks, Operating Systems.",
+      "description": "Relevant Coursework: Data Structures, OOP, Database Systems, Software Engineering, Networks, Operating Systems. CGPA: 3.7/4.0.",
       "link": ""
     },
     {
       "category": "Certification",
       "title": "IBM Full-Stack JavaScript Developer (Professional Certificate)",
       "period": "Sep 2026",
-      "description": "Professional Certificate from IBM via Coursera.",
+      "description": "Certified by IBM via Coursera.",
       "link": "https://coursera.org/verify/professional-cert/ACOM3SC87IX4"
     },
     {
@@ -86,7 +83,7 @@
       "category": "Training",
       "title": "Saylani Mass IT Training (SMIT) - Modern Web & App Development Training",
       "period": "Mar 2026 - Present",
-      "description": "Modern Web & App Development Training in Karachi, Pakistan.",
+      "description": "Ongoing modern web and app development training.",
       "link": ""
     }
   ]
